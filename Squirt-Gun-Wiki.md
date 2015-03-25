@@ -1,1 +1,2 @@
-Welcome to the squirt_gun wiki!
+## Welcome to the Squirt Gun wiki!
+
