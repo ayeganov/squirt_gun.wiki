@@ -10,7 +10,7 @@ _It is assumed that the distribution is raspbian wheezy. This page describes how
 We are going to borrow the packages we need from raspbian distribution jessie, which already has all the necessary libraries.
 
 1. sudo vim /etc/apt/sources.list
-2. Insert this line at the end: deb http://archive.raspbian.org/raspbian/ jessie main
+2. Insert this line at the end: **deb http://archive.raspbian.org/raspbian/ jessie main**
 3. sudo apt-get update
 4. sudo apt-get install python3 python3-pip
 5. sudo apt-get install python3-scipy python3-numpy
