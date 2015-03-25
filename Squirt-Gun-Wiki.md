@@ -1,3 +1,3 @@
 ## Welcome to the Squirt Gun wiki!
 
-[Link Text](Raspberry-PI-Setup)
+[Raspberry PI Setup](Raspberry-PI-Setup)
